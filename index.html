@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dharaneesh | Portfolio</title>
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="bg-canvas"></canvas>
+<div class="bg-overlay"></div>
+
+<aside class="left-panel">
+  <div class="profile-card">
+    <img src="assets/profile.jpeg" alt="Dharaneesh">
+    <h3>Dharaneesh V</h3>
+    <!-- <p>Software Developer<br>& UI/UX Designer</p> -->
+     <br>
+    
+    <div class="socials">
+      <a href="https://github.com/Dharaneeshv16"><i class="bi bi-github"></i></a>
+      <a href="https://linkedin.com/in/dharaneesh-v-2276072a5"><i class="bi bi-linkedin"></i></a>
+      <a href="#"><i class="bi bi-twitter-x"></i></a>
+      <a href="#"><i class="bi bi-instagram"></i></a>
+    </div>
+  </div>
+</aside>
+
+<nav class="right-panel">
+  <div class="nav-links">
+    <a href="#home" class="nav-item active" data-tooltip="Home"><i class="bi bi-house"></i></a>
+    <a href="#about" class="nav-item" data-tooltip="About"><i class="bi bi-person"></i></a>
+    <a href="#projects" class="nav-item" data-tooltip="Work"><i class="bi bi-briefcase"></i></a>
+    <a href="#contact" class="nav-item" data-tooltip="Contact"><i class="bi bi-envelope"></i></a>
+  </div>
+</nav>
+
+<main class="main-content">
+
+  <section id="home" class="section hero">
+    <span class="badge"><i class="bi bi-house-door"></i> INTRODUCE</span>
+    <h1>Hi, I'm <span>Dharaneesh</span><br>Full Stack & Software Developer</h1>
+    <p class="hero-subtext">I’m a full stack and software developer who builds scalable, responsive, and
+    user-focused applications. I enjoy working across the stack — from crafting
+    clean interfaces to developing reliable backend systems.</p>
+  </section>
+
+  <section id="about" class="section">
+    <span class="badge">ABOUT</span>
+    <h2>Every great product begins<br>with a <span>compelling story</span>.</h2>
+    <p class="about-text"> My journey started with curiosity about how software works at every layer.
+    Over time, I evolved into a full stack and software developer with a strong
+    foundation in problem-solving, system design, and modern web technologies.
+    I focus on building applications that are efficient, maintainable, and
+    deliver real value to users.</p>
+  </section>
+
+  <section id="projects" class="section">
+    <span class="badge">PROJECTS</span>
+    <h2>Featured <span>Work</span></h2>
+    <div class="project-list">
+      <div class="project-card">
+        <div class="project-img">
+           <img src="./assets/2.jpg" alt="Integrated Offline Compiler">
+        </div>
+        <div class="project-info">
+          <h3>Integrated Offline Compiler</h3>
+          <p> Offline desktop compiler for writing, compiling, and running programs
+  without internet access.</p>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-img">
+           <img src="./assets/3.png" alt="SEM Image Analysis for Crack Detection">
+        </div>
+        <div class="project-info">
+          <h3>SEM Image Analysis for Crack Detection</h3>
+          <p>  <p>
+  Image analysis approach using SEM images to accurately detect, segment,
+  and measure cracks in composite materials used in aircraft structures.
+</p></p>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-img">
+          <img src="./assets/4.png" alt="Weather App">
+        </div>
+        <div class="project-info">
+          <h3>Weather App</h3>
+          <p>A Flutter app that fetches and displays real-time weather data using a public API with a simple and intuitive interface.</p>
+        </div>
+      </div>
+      <div class="project-card">
+        <div class="project-img">
+          <img src="./assets/image1.jpg" alt="VR Quest 2">
+        </div>
+        <div class="project-info">
+          <h3>VR Shooting Game (Meta Quest 2)</h3>
+          <p>Built a VR shooting game for Meta Quest with precise aiming and interactive bottle-breaking mechanics.
+Focused on real-time user interaction, immersive design, and optimized performance in Unity.</p>
+        </div>
+      </div>
+    </div>  
+  </section>
+
+  <section id="contact" class="section">
+    <span class="badge"><i class="bi bi-envelope"></i> GET IN TOUCH</span>
+    <h2>Let's Create <span>Something Great</span></h2>
+    <div class="contact-container">
+      <p>Currently available for freelance & full-time opportunities.</p>
+      <h3 class="email-display">dharaneeshv162006@gmail.com</h3>
+      <button class="hire-me">COPY EMAIL</button>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 Dharaneesh V. Built with passion.</p>
+  </footer>
+
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
